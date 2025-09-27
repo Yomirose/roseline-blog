@@ -11,5 +11,10 @@ venv/
 # Ignore logs
 *.log
 
+# Ignore IDE settings
+.idea/
+inspectionProfiles/
+
+
 # Ignore test data
 data/test_data.json
